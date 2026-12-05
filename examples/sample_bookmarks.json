@@ -1,0 +1,61 @@
+{
+  "_comment": "FICTIONAL EXAMPLE DATA. Every handle and post in this file is made up for the demo. These are not real X accounts and not real bookmarks.",
+  "bookmarks": [
+    {
+      "id": "1001",
+      "author": "fictional_lintfox",
+      "text": "Shipped a tiny demo of Lintfox, an AI coding helper that reviews Python diffs in the terminal. Sample repo: https://github.com/example-org/lintfox",
+      "url": "https://x.com/fictional_lintfox/status/1001",
+      "created_at": "2026-02-02T09:00:00Z"
+    },
+    {
+      "id": "1002",
+      "author": "fictional_tabbylamp",
+      "text": "Tried TabbyLamp, a made-up IDE plugin that completes functions while you type. It only exists in this example.",
+      "url": "https://x.com/fictional_tabbylamp/status/1002",
+      "created_at": "2026-02-03T09:00:00Z"
+    },
+    {
+      "id": "1003",
+      "author": "fictional_paperclip",
+      "text": "Paperclip runs an agent workflow that chains research steps and files a note at the end. Fictional demo, no repo yet.",
+      "url": "https://x.com/fictional_paperclip/status/1003",
+      "created_at": "2026-02-04T09:00:00Z"
+    },
+    {
+      "id": "1004",
+      "author": "fictional_queuebird",
+      "text": "Demo of a workflow runner named Queuebird: it schedules agent tasks from a YAML file. https://github.com/example-org/queuebird",
+      "url": "https://x.com/fictional_queuebird/status/1004",
+      "created_at": "2026-02-05T09:00:00Z"
+    },
+    {
+      "id": "1005",
+      "author": "fictional_starling",
+      "text": "Starling Notes is an open-source markdown garden for class notes. Code: https://github.com/example-org/starling-notes",
+      "url": "https://x.com/fictional_starling/status/1005",
+      "created_at": "2026-02-06T09:00:00Z"
+    },
+    {
+      "id": "1006",
+      "author": "fictional_willow",
+      "text": "Willow is a free embeddings API for demos. Endpoint: https://api.willow.example/v1/embeddings — not a real service.",
+      "url": "https://x.com/fictional_willow/status/1006",
+      "created_at": "2026-02-07T09:00:00Z"
+    },
+    {
+      "id": "1007",
+      "author": "fictional_promptcache",
+      "text": "Tutorial: how to cache chat prompts with a pattern called PromptCache. Notes: https://example.com/tutorials/prompt-cache",
+      "url": "https://x.com/fictional_promptcache/status/1007",
+      "created_at": "2026-02-08T09:00:00Z"
+    },
+    {
+      "id": "1008",
+      "author": "fictional_bluemug",
+      "text": "The blue mug on my desk has no project and no tool. This fictional bookmark is just about Tuesday coffee.",
+      "url": "https://x.com/fictional_bluemug/status/1008",
+      "created_at": "2026-02-09T09:00:00Z"
+    }
+  ]
+}

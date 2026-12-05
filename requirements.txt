@@ -1,0 +1,3 @@
+# Runtime: none. Python 3.10+ standard library is enough to run the tool.
+# This file installs what the tests need:
+pytest>=8.0
